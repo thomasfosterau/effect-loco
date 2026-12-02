@@ -10,7 +10,7 @@ The packages are released with [Changesets](https://github.com/changesets/change
 
 `vp run release:dry-run` builds and shows what would be published, without publishing or tagging.
 
-Every job in the workflow first verifies `.github/workflows/actions.lock`. The release jobs install with `--ignore-scripts`, so no dependency lifecycle script runs where `id-token: write` is held. pnpm adds provenance itself; don't pass `--provenance`.
+Every action in the workflow is pinned to a full commit SHA. The release jobs install with `--ignore-scripts`, so no dependency lifecycle script runs where `id-token: write` is held. pnpm adds provenance itself; don't pass `--provenance`.
 
 ## One-time setup (owner)
 
