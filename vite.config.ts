@@ -5,19 +5,9 @@ import { defineConfig } from "vite-plus"
 const ignored = ["**/dist/**", "**/build/**", "**/coverage/**", "**/*.tsbuildinfo"]
 
 // Every package's `dist/`, which the release publishes.
-const buildAll = [
-  "codegen",
-  "codegen-kotlin",
-  "codegen-swift",
-  "codegen-typescript",
-  "loco",
-  "loco-cli",
-  "loco-compose",
-  "loco-react",
-  "loco-svelte",
-  "loco-swiftui",
-  "loco-uikit"
-].map((name) => `@thomasfosterau/effect-${name}#build`)
+const buildAll = ["loco", "loco-cli", "loco-compose", "loco-react", "loco-svelte", "loco-swiftui", "loco-uikit"].map(
+  (name) => `@thomasfosterau/effect-${name}#build`
+)
 
 export default defineConfig({
   // Format with fixes, lint without: a type-aware autofix at commit time would

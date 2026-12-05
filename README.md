@@ -11,7 +11,7 @@ Write apps and components once with [Effect](https://effect.website), then compi
 component modules ──▶ effect-loco (DSL) ──▶ IR ──▶ effect-loco-cli ──▶ target package ──▶ effect-codegen-<lang> ──▶ files
 ```
 
-Components describe props, state, views and events with the DSL. Side effects are declared as `Schema`-typed services that each target emits as a native interface for the host app to implement. The `loco` CLI builds the IR and hands it to each target, which prints source through a codegen package. The codegen packages know nothing about effect-loco and suit any Effect-based code generation.
+Components describe props, state, views and events with the DSL. Side effects are declared as `Schema`-typed services that each target emits as a native interface for the host app to implement. The `loco` CLI builds the IR and hands it to each target, which prints source through a codegen package. The codegen packages live in [effect-codegen](https://github.com/thomasfosterau/effect-codegen): they know nothing about effect-loco and suit any Effect-based code generation.
 
 ## Install
 
@@ -24,13 +24,11 @@ pnpm add @thomasfosterau/effect-loco effect
 
 ## Packages
 
-| Package                                                                                                                                                                                                  | Description                                                     |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
-| [`@thomasfosterau/effect-loco`](packages/loco)                                                                                                                                                           | Component DSL, IR and target interface                          |
-| [`@thomasfosterau/effect-loco-cli`](packages/loco-cli)                                                                                                                                                   | The `loco` command line interface                               |
-| [`@thomasfosterau/effect-loco-react`](packages/loco-react), [`-svelte`](packages/loco-svelte), [`-swiftui`](packages/loco-swiftui), [`-uikit`](packages/loco-uikit), [`-compose`](packages/loco-compose) | Framework targets                                               |
-| [`@thomasfosterau/effect-codegen`](packages/codegen)                                                                                                                                                     | Language-agnostic codegen primitives (documents, printing, I/O) |
-| [`@thomasfosterau/effect-codegen-typescript`](packages/codegen-typescript), [`-swift`](packages/codegen-swift), [`-kotlin`](packages/codegen-kotlin)                                                     | Language ASTs and printers                                      |
+| Package                                                                                                                                                                                                  | Description                            |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
+| [`@thomasfosterau/effect-loco`](packages/loco)                                                                                                                                                           | Component DSL, IR and target interface |
+| [`@thomasfosterau/effect-loco-cli`](packages/loco-cli)                                                                                                                                                   | The `loco` command line interface      |
+| [`@thomasfosterau/effect-loco-react`](packages/loco-react), [`-svelte`](packages/loco-svelte), [`-swiftui`](packages/loco-swiftui), [`-uikit`](packages/loco-uikit), [`-compose`](packages/loco-compose) | Framework targets                      |
 
 ## More
 

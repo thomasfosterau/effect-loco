@@ -1,8 +1,4 @@
 ---
-"@thomasfosterau/effect-codegen": patch
-"@thomasfosterau/effect-codegen-kotlin": patch
-"@thomasfosterau/effect-codegen-swift": patch
-"@thomasfosterau/effect-codegen-typescript": patch
 "@thomasfosterau/effect-loco": patch
 "@thomasfosterau/effect-loco-compose": patch
 "@thomasfosterau/effect-loco-react": patch

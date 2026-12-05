@@ -5,12 +5,6 @@
   "references": [
     {
       "path": "../loco"
-    },
-    {
-      "path": "../codegen"
-    },
-    {
-      "path": "../codegen-kotlin"
     }
   ]
 }
