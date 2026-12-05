@@ -6,10 +6,6 @@ const ignored = ["**/dist/**", "**/build/**", "**/coverage/**", "**/*.tsbuildinf
 
 // Every package's `dist/`, which the release publishes.
 const buildAll = [
-  "codegen",
-  "codegen-kotlin",
-  "codegen-swift",
-  "codegen-typescript",
   "loco",
   "loco-cli",
   "loco-compose",

@@ -38,8 +38,6 @@
     "access": "public"
   },
   "dependencies": {
-    "@thomasfosterau/effect-codegen": "workspace:^",
-    "@thomasfosterau/effect-codegen-kotlin": "workspace:^",
     "@thomasfosterau/effect-loco": "workspace:^"
   },
   "devDependencies": {

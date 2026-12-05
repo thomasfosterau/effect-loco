@@ -6,10 +6,6 @@
     // Workspace dependencies the package scaffolds declare ahead of the code
     // that imports them. Remove each name once every package that lists it
     // imports it.
-    "@thomasfosterau/effect-codegen",
-    "@thomasfosterau/effect-codegen-kotlin",
-    "@thomasfosterau/effect-codegen-swift",
-    "@thomasfosterau/effect-codegen-typescript",
     "@thomasfosterau/effect-loco",
     // Tooling that fallow cannot see a use of (bins run from vite.config.ts
     // tasks and the `prepare` script, type-only packages, config plugins).
@@ -45,22 +41,6 @@
   "boundaries": {
     "zones": [
       {
-        "name": "codegen",
-        "patterns": ["packages/codegen/**"]
-      },
-      {
-        "name": "codegen-typescript",
-        "patterns": ["packages/codegen-typescript/**"]
-      },
-      {
-        "name": "codegen-swift",
-        "patterns": ["packages/codegen-swift/**"]
-      },
-      {
-        "name": "codegen-kotlin",
-        "patterns": ["packages/codegen-kotlin/**"]
-      },
-      {
         "name": "loco",
         "patterns": ["packages/loco/**"]
       },
@@ -91,48 +71,32 @@
     ],
     "rules": [
       {
-        "from": "codegen",
-        "allow": []
-      },
-      {
-        "from": "codegen-typescript",
-        "allow": ["codegen"]
-      },
-      {
-        "from": "codegen-swift",
-        "allow": ["codegen"]
-      },
-      {
-        "from": "codegen-kotlin",
-        "allow": ["codegen"]
-      },
-      {
         "from": "loco",
         "allow": []
       },
       {
         "from": "loco-cli",
-        "allow": ["loco", "codegen"]
+        "allow": ["loco"]
       },
       {
         "from": "loco-react",
-        "allow": ["loco", "codegen", "codegen-typescript"]
+        "allow": ["loco"]
       },
       {
         "from": "loco-svelte",
-        "allow": ["loco", "codegen", "codegen-typescript"]
+        "allow": ["loco"]
       },
       {
         "from": "loco-swiftui",
-        "allow": ["loco", "codegen", "codegen-swift"]
+        "allow": ["loco"]
       },
       {
         "from": "loco-uikit",
-        "allow": ["loco", "codegen", "codegen-swift"]
+        "allow": ["loco"]
       },
       {
         "from": "loco-compose",
-        "allow": ["loco", "codegen", "codegen-kotlin"]
+        "allow": ["loco"]
       }
     ]
   },

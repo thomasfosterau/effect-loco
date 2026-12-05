@@ -44,7 +44,7 @@ Give it a `vite.config.ts` calling `packageConfig()` from `vite.package.ts`, a `
 - Exports follow Effect v4's layout: one PascalCase module per concept, re-exported as a namespace from `index.ts` (`export * as Component from "./Component.ts"`) and importable through its own subpath (`./Component`, served by the `./*` export). Private code goes in `internal/`.
 - `effect` is a peer of every published package (`^4.0.0` unless a dependency requires more), never a dependency: two copies break `Context` / `Schema` identity.
 - Component logic in the IR is limited to views, state and events; side effects are `Schema`-typed services the host app implements. Generated code is idiomatic for its framework, not a runtime shim.
-- The `codegen` packages stay generic: they never depend on or mention effect-loco.
+- The targets print through the `@thomasfosterau/effect-codegen*` packages from npm, which [effect-codegen](https://github.com/thomasfosterau/effect-codegen) publishes; they never depend on or mention effect-loco.
 - Fix lint findings rather than disabling rules; a rule is relaxed only in `vite.config.ts`, scoped and with its reason.
 
 ### Comments

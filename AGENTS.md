@@ -5,7 +5,7 @@ Read [README.md](README.md) and [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md) fir
 - You may open pull requests in this repository (GitHub MCP tools or `gh`). Say which gates ran and which couldn't.
 - Out-of-scope work you notice: file an issue and move on.
 - Write idiomatic Effect v4 (see docs/CONTRIBUTING.md); non-idiomatic code that isn't a trivial fix gets an issue listing the sites and the replacement.
-- The `codegen-<language>` packages must never depend on or mention effect-loco; `.fallowrc.json`'s boundaries enforce the imports, review enforces the wording.
+- The `@thomasfosterau/effect-codegen*` packages are published from [effect-codegen](https://github.com/thomasfosterau/effect-codegen); a change they need goes there, never into a copy here.
 - `vp check` and `vp run check` are different commands: format + lint, and the type gate.
 - Publish only through the Release workflow (`vp run release`; there is no publish script). Release-path registry calls go through `vp pm`, never `npm` / `pnpm` directly; rely on `vp pm publish -r` skipping published versions.
 
