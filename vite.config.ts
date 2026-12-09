@@ -94,6 +94,12 @@ export default defineConfig({
         command: "vp check && vp run check && vp run -r test:unit && vp run -r build && pnpm audit --audit-level high",
         cache: false
       },
+      // The `latest` CI leg: only what runs on Node, so the Node-independent
+      // gates run once (create's docs/testing.md).
+      "ci:node": {
+        command: "vp run -r test:unit && vp run -r build",
+        cache: false
+      },
       // The type gate: every package's `src` (project references) plus the
       // suites and configs, under the Effect-patched native `tsc`.
       check: {
