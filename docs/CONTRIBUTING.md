@@ -57,11 +57,11 @@ Give it a `vite.config.ts` calling `packageConfig()` from `vite.package.ts`, a `
 ### Tests
 
 - Tests live in `packages/<name>/test/**/*.test.ts`, use `@effect/vitest` (`it.effect` for effectful tests) and import packages by name. Prefer snapshots for printers and generated output.
-- Test logic, edge cases and regressions; don't test what the type system already enforces, or trivial code.
+- Follow the shared [testing policy](https://github.com/thomasfosterau/create/blob/trunk/docs/testing.md). Test logic, edge cases and regressions; don't test what the type system already enforces, or trivial code.
 
 ## Before you push
 
-Run `vp run ci` (format, lint, type gate, tests, build, `pnpm audit`). The pre-commit hook already ran the fallow audit.
+Run `vp run ci` (format, lint, type gate, tests, build, `pnpm audit`). CI runs it on Node `lts`, and `vp run ci:node` (the suites and builds) on `latest`; the dev container builds only when its inputs change. The pre-commit hook already ran the fallow audit.
 
 ## Changesets
 
